@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "matplot": "^0.0.1-security",
+    "matplotlib": "^1.0.0",
+    "numpy": "^0.0.1",
+    "react": "^19.2.0"
+  }
+}
